@@ -14,12 +14,37 @@ filter them, open a detailed travel page for any country, and save favourites
 to a wishlist. Everything you have seen keeps working without a connection,
 and the app refreshes stale data by itself when you are back online.
 
+## Screenshots
+
+### Login and registration
+
 <p>
-  <img src="docs/screenshots/02-onboarding.png" width="190" alt="Onboarding" />
-  <img src="docs/screenshots/04-home.png" width="190" alt="Home" />
-  <img src="docs/screenshots/05-details.png" width="190" alt="Country details" />
-  <img src="docs/screenshots/08-offline-home.png" width="190" alt="Offline home" />
-  <img src="docs/screenshots/12-dark-home.png" width="190" alt="Dark mode" />
+  <img src="docs/screenshots/03-login.png" width="190" alt="Login screen" />
+  <img src="docs/screenshots/15-register.png" width="190" alt="Create account screen" />
+</p>
+
+### Home and region filters
+
+<p>
+  <img src="docs/screenshots/16-home-current.png" width="190" alt="Home screen with all countries" />
+  <img src="docs/screenshots/17-home-africa-filter.png" width="190" alt="Home filtered to Africa" />
+  <img src="docs/screenshots/18-home-americas-filter.png" width="190" alt="Home filtered to the Americas" />
+  <img src="docs/screenshots/19-home-asia-filter.png" width="190" alt="Home filtered to Asia" />
+</p>
+
+### Country details and favourites
+
+<p>
+  <img src="docs/screenshots/05-details.png" width="190" alt="Country details screen" />
+  <img src="docs/screenshots/20-favourites-current.png" width="190" alt="Favourites wishlist" />
+</p>
+
+### Offline-first feature
+
+<p>
+  <img src="docs/screenshots/23-offline-home.png" width="190" alt="Country list available offline" />
+  <img src="docs/screenshots/21-offline-favourites.png" width="190" alt="Wishlist available offline" />
+  <img src="docs/screenshots/22-offline-country-details.png" width="190" alt="Saved country details available offline" />
 </p>
 
 More screenshots are in [`docs/screenshots`](docs/screenshots).
