@@ -59,9 +59,10 @@ More screenshots are in [`docs/screenshots`](docs/screenshots).
 4. [Offline-first design](#offline-first-design)
 5. [Architecture](#architecture)
 6. [Key decisions](#key-decisions)
-7. [Testing and quality](#testing-and-quality)
-8. [Known limitations](#known-limitations)
-9. [Credits](#credits)
+7. [AI usage](#ai-usage)
+8. [Testing and quality](#testing-and-quality)
+9. [Known limitations](#known-limitations)
+10. [Credits](#credits)
 
 ---
 
@@ -328,6 +329,12 @@ Library 14.
 
 12. **Every commit passes `npm run verify`.** Commits run only after lint,
     typecheck and all tests pass.
+
+---
+
+## AI usage
+
+AI was used as a pair programmer for planning, implementation, tests, and documentation. I reviewed and ran the code, and corrected outputs when they did not match the assignment or app behavior. For example, the initial auth approach would have put tokens in Redux and persisted them to AsyncStorage; it was changed so tokens are stored only in the Keychain. The full tool disclosure and additional corrections are in [`AI_USAGE.md`](AI_USAGE.md).
 
 ---
 
