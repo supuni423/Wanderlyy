@@ -29,6 +29,7 @@ export interface CountriesCacheState {
 
 const initialState: CountriesCacheState = { list: null, details: {} };
 
+//! SHOW: Offline feature — RTK Query success responses are copied into this persisted cache.
 const countriesCacheSlice = createSlice({
   name: 'countriesCache',
   initialState,

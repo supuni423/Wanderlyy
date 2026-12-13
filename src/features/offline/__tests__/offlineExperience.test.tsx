@@ -129,6 +129,7 @@ describe('offline discovery', () => {
     expect(fetchSpy).not.toHaveBeenCalled();
   });
 
+  //! SHOW: Testing — this integration test demonstrates offline use and loading after reconnect.
   it('explains an unsaved page offline, then loads it on reconnect', async () => {
     const fetchSpy = jest
       .spyOn(globalThis, 'fetch')

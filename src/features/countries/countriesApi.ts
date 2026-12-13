@@ -84,6 +84,7 @@ export const countriesApi = createApi({
   // returns they resume and refresh only if the data is older than
   // 30 min (also when a screen opens). This protects the monthly quota.
   refetchOnMountOrArgChange: STALE_AFTER_SECONDS,
+  //! SHOW: RTK Query — endpoint definitions create the useGetCountriesQuery and useGetCountryByCodeQuery hooks below.
   endpoints: build => ({
     getCountries: build.query<CountrySummary[], void>({
       async queryFn(_arg, _api, _extra, fetchPage) {

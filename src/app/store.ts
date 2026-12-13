@@ -25,6 +25,7 @@ import { authPersistConfig, rootPersistConfig } from './persistence';
  * - makeStore(): plain, in-memory store (used by tests)
  * - makePersistedStore(): the app's store, saved to AsyncStorage
  */
+//! SHOW: Redux Toolkit — feature reducers and RTK Query reducers are registered here.
 const reducers = {
   favourites: favouritesReducer,
   countriesCache: countriesCacheReducer,

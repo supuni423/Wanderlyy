@@ -12,6 +12,7 @@ const NAME_PATTERN = /^[\p{L}][\p{L}\s'-]*$/u;
 
 const requiredText = (message: string) => z.string().trim().min(1, message);
 
+//! SHOW: Form validation — Zod schemas are connected to React Hook Form with zodResolver in LoginScreen.tsx and RegisterScreen.tsx.
 export const loginSchema = z.object({
   username: requiredText('Enter your username').regex(
     /^\S+$/,

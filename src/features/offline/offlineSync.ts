@@ -23,6 +23,7 @@ export type SyncState = {
  * could not download their pages then, so fetch the missing ones now
  * (the cache slice stores each one as it arrives).
  */
+//! SHOW: Offline feature — on reconnect, fetches missing pages for favourites saved offline.
 export const syncAfterReconnect = createAsyncThunk<
   { downloaded: string[] },
   void,

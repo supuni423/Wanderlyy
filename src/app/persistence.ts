@@ -110,6 +110,7 @@ function sanitizeFavourites(state: Stored): Stored {
   return { ...state, favourites: { ids, entities } };
 }
 
+//! SHOW: Persistence — AsyncStorage and redux-persist save favourites, offline cache and theme across restarts.
 export const rootPersistConfig = {
   key: 'root',
   storage: AsyncStorage,

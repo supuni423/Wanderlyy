@@ -11,6 +11,7 @@ import type { RootStackParamList } from './types';
 
 const Root = createNativeStackNavigator<RootStackParamList>();
 
+//! SHOW: Navigation — root navigator switches between Auth and Main based on sign-in state.
 /**
  * Auth flow: only one branch is registered at a time, chosen from the
  * auth slice. Signing in or out swaps the branch, so the Back button can

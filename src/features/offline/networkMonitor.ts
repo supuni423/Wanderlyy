@@ -19,6 +19,7 @@ import { syncAfterReconnect, type SyncState } from './offlineSync';
  *
  * Returns a function that stops listening.
  */
+//! SHOW: Offline feature — NetInfo detects connectivity changes and starts sync on reconnect.
 export function startNetworkMonitor(
   dispatch: ThunkDispatch<SyncState, unknown, UnknownAction>,
 ): () => void {

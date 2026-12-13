@@ -22,6 +22,7 @@ const adapter = createEntityAdapter<FavouriteCountry, string>({
 
 export type FavouritesState = EntityState<FavouriteCountry, string>;
 
+//! SHOW: Favourites — toggleFavourite, restoreFavourite, removeFavourite and clearFavourites reducers.
 const favouritesSlice = createSlice({
   name: 'favourites',
   initialState: adapter.getInitialState(),
